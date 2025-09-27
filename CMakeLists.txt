@@ -5,7 +5,5 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
-# Subdirectories for the three targets
 add_subdirectory(src/foo)
 add_subdirectory(src/bar)
-add_subdirectory(src/foobar)
